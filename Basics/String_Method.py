@@ -4,7 +4,7 @@
 # x = a.swapcase()
 # x = a.islower()
 # print(x)
-# print("saumya singh is excillent")
+# print(" singh is excillent")
 
 
 # lcount = 0
